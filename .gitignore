@@ -1,0 +1,21 @@
+# Данные (большие файлы)
+data/geo_data_sample/
+data/*.parquet
+data/city_for_message/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
